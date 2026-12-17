@@ -161,7 +161,8 @@ edesur-causal-inference/
 
 ```bash
 # 1. Clone and enter the repository
-git clone <your-repo-url>
+git clone https://github.com/Toki-prog/edesur-causal-inference.git
+git push -u origin main
 cd edesur-causal-inference
 
 # 2. (Recommended) Create an isolated environment
