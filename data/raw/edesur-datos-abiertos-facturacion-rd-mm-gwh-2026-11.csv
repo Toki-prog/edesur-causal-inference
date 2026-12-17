@@ -1,0 +1,612 @@
+ZONA,FACTURACION (RD$ MM),FACTURACION (GWH),MES,AÑO
+Zona 1 - Distrito,1361.243401,160.252554,Enero,2017
+Zona 2 - San Cristóbal,609.8808674,78.336574,Enero,2017
+Zona 3 - Baní,156.948441,20.17206,Enero,2017
+Zona 4 - San Juan,68.5689925,9.87257,Enero,2017
+Zona 5 - Barahona,100.3083413,12.637818,Enero,2017
+Zona 1 - Distrito,1334.689031,150.250946,Febrero,2017
+Zona 2 - San Cristóbal,643.0311756,78.065277,Febrero,2017
+Zona 3 - Baní,145.8935165,18.51938,Febrero,2017
+Zona 4 - San Juan,66.6592818,9.402245,Febrero,2017
+Zona 5 - Barahona,96.3087224,12.453669,Febrero,2017
+Zona 1 - Distrito,1393.649273,154.393663,Marzo,2017
+Zona 2 - San Cristóbal,631.7381349,84.830669,Marzo,2017
+Zona 3 - Baní,151.7817946,19.613968,Marzo,2017
+Zona 4 - San Juan,68.6777829,9.752127,Marzo,2017
+Zona 5 - Barahona,116.0599675,12.556487,Marzo,2017
+Zona 1 - Distrito,1432.449153,164.165715,Abril,2017
+Zona 2 - San Cristóbal,664.8004331,87.203976,Abril,2017
+Zona 3 - Baní,156.5970399,20.55081,Abril,2017
+Zona 4 - San Juan,67.0570324,9.629273,Abril,2017
+Zona 5 - Barahona,77.6855988,12.075186,Abril,2017
+Zona 1 - Distrito,1412.591846,160.957653,Mayo,2017
+Zona 2 - San Cristóbal,662.092124,85.087549,Mayo,2017
+Zona 3 - Baní,149.1128931,18.893115,Mayo,2017
+Zona 4 - San Juan,69.3228705,9.966589,Mayo,2017
+Zona 5 - Barahona,95.3173498,12.18503,Mayo,2017
+Zona 1 - Distrito,1594.181016,181.847605,Junio,2017
+Zona 2 - San Cristóbal,711.7689237,90.567447,Junio,2017
+Zona 3 - Baní,151.8042896,20.152836,Junio,2017
+Zona 4 - San Juan,73.4631284,10.336404,Junio,2017
+Zona 5 - Barahona,101.9641449,12.432545,Junio,2017
+Zona 1 - Distrito,1630.53351,182.090566,Julio,2017
+Zona 2 - San Cristóbal,738.9560739,94.595111,Julio,2017
+Zona 3 - Baní,162.8406928,20.877993,Julio,2017
+Zona 4 - San Juan,73.8042489,10.373783,Julio,2017
+Zona 5 - Barahona,98.1786479,12.844839,Julio,2017
+Zona 1 - Distrito,1689.205782,190.2214,Agosto,2017
+Zona 2 - San Cristóbal,741.2881825,96.716789,Agosto,2017
+Zona 3 - Baní,170.3604303,21.559632,Agosto,2017
+Zona 4 - San Juan,76.6695436,10.700652,Agosto,2017
+Zona 5 - Barahona,103.062778,13.239039,Agosto,2017
+Zona 1 - Distrito,1674.561421,187.789633,Septiembre,2017
+Zona 2 - San Cristóbal,752.0362319,98.36886,Septiembre,2017
+Zona 3 - Baní,176.9493716,22.016672,Septiembre,2017
+Zona 4 - San Juan,76.1018741,10.681673,Septiembre,2017
+Zona 5 - Barahona,108.8207442,13.767332,Septiembre,2017
+Zona 1 - Distrito,1644.406309,184.28297,Octubre,2017
+Zona 2 - San Cristóbal,803.7263496,97.509018,Octubre,2017
+Zona 3 - Baní,162.793252,20.065395,Octubre,2017
+Zona 4 - San Juan,80.3766712,10.45636,Octubre,2017
+Zona 5 - Barahona,116.526198,14.100549,Octubre,2017
+Zona 1 - Distrito,1606.142893,182.057999,Noviembre,2017
+Zona 2 - San Cristóbal,754.3600823,99.238465,Noviembre,2017
+Zona 3 - Baní,160.6744012,19.916274,Noviembre,2017
+Zona 4 - San Juan,74.9982927,10.284204,Noviembre,2017
+Zona 5 - Barahona,99.5766477,12.785638,Noviembre,2017
+Zona 1 - Distrito,1546.438898,175.150418,Diciembre,2017
+Zona 2 - San Cristóbal,739.1867598,96.966989,Diciembre,2017
+Zona 3 - Baní,162.8652818,18.941527,Diciembre,2017
+Zona 4 - San Juan,70.7176875,9.833479,Diciembre,2017
+Zona 5 - Barahona,106.7642507,13.601712,Diciembre,2017
+Zona 1 - Distrito,1396.503613,155.768042,Enero,2018
+Zona 2 - San Cristóbal,694.7451976,89.571421,Enero,2018
+Zona 3 - Baní,149.954942,20.703038,Enero,2018
+Zona 4 - San Juan,73.7697933,10.305601,Enero,2018
+Zona 5 - Barahona,104.0581032,13.217685,Enero,2018
+Zona 1 - Distrito,1344.949932,151.386518,Febrero,2018
+Zona 2 - San Cristóbal,677.1201812,88.561346,Febrero,2018
+Zona 3 - Baní,153.8915105,19.488883,Febrero,2018
+Zona 4 - San Juan,72.2595112,10.008116,Febrero,2018
+Zona 5 - Barahona,90.6142861,11.468912,Febrero,2018
+Zona 1 - Distrito,1265.52964,140.278593,Marzo,2018
+Zona 2 - San Cristóbal,641.7268822,83.119988,Marzo,2018
+Zona 3 - Baní,158.1296532,20.294463,Marzo,2018
+Zona 4 - San Juan,67.2290909,9.277827,Marzo,2018
+Zona 5 - Barahona,95.7282921,12.193042,Marzo,2018
+Zona 1 - Distrito,1504.144798,167.124464,Abril,2018
+Zona 2 - San Cristóbal,738.4724236,96.067716,Abril,2018
+Zona 3 - Baní,182.021279,23.025432,Abril,2018
+Zona 4 - San Juan,74.0632229,10.386663,Abril,2018
+Zona 5 - Barahona,106.9716393,13.828307,Abril,2018
+Zona 1 - Distrito,1540.175492,171.292445,Mayo,2018
+Zona 2 - San Cristóbal,776.0858614,100.489973,Mayo,2018
+Zona 3 - Baní,174.5671397,22.071234,Mayo,2018
+Zona 4 - San Juan,78.2717246,10.891574,Mayo,2018
+Zona 5 - Barahona,111.8368811,14.210777,Mayo,2018
+Zona 1 - Distrito,1692.270722,182.391315,Junio,2018
+Zona 2 - San Cristóbal,802.7153825,103.41697,Junio,2018
+Zona 3 - Baní,179.1380165,22.136002,Junio,2018
+Zona 4 - San Juan,80.4365293,11.156125,Junio,2018
+Zona 5 - Barahona,114.1711394,14.284716,Junio,2018
+Zona 1 - Distrito,1720.121238,189.309982,Julio,2018
+Zona 2 - San Cristóbal,835.3573679,107.460447,Julio,2018
+Zona 3 - Baní,182.2961258,22.877148,Julio,2018
+Zona 4 - San Juan,82.3381047,11.397325,Julio,2018
+Zona 5 - Barahona,118.4856971,14.437456,Julio,2018
+Zona 1 - Distrito,1762.974176,191.629951,Agosto,2018
+Zona 2 - San Cristóbal,851.2774631,109.132318,Agosto,2018
+Zona 3 - Baní,189.9281818,23.657609,Agosto,2018
+Zona 4 - San Juan,83.6330134,11.475008,Agosto,2018
+Zona 5 - Barahona,122.9291179,15.187238,Agosto,2018
+Zona 1 - Distrito,1681.803309,185.459158,Septiembre,2018
+Zona 2 - San Cristóbal,836.9943059,107.915532,Septiembre,2018
+Zona 3 - Baní,194.636607,24.110859,Septiembre,2018
+Zona 4 - San Juan,81.664229,11.219471,Septiembre,2018
+Zona 5 - Barahona,119.2737947,14.988003,Septiembre,2018
+Zona 1 - Distrito,1638.525662,180.65808,Octubre,2018
+Zona 2 - San Cristóbal,804.0558219,103.634377,Octubre,2018
+Zona 3 - Baní,184.8166903,23.437015,Octubre,2018
+Zona 4 - San Juan,78.1216777,10.880206,Octubre,2018
+Zona 5 - Barahona,116.6558296,14.652802,Octubre,2018
+Zona 1 - Distrito,1642.638367,181.936447,Noviembre,2018
+Zona 2 - San Cristóbal,834.3334743,107.94408,Noviembre,2018
+Zona 3 - Baní,208.779883,26.539016,Noviembre,2018
+Zona 4 - San Juan,79.5922273,10.916708,Noviembre,2018
+Zona 5 - Barahona,113.4407612,14.329994,Noviembre,2018
+Zona 1 - Distrito,1607.259949,177.31685,Diciembre,2018
+Zona 2 - San Cristóbal,803.7106469,106.210703,Diciembre,2018
+Zona 3 - Baní,198.8303136,25.275997,Diciembre,2018
+Zona 4 - San Juan,79.1171918,10.74927,Diciembre,2018
+Zona 5 - Barahona,115.1054731,14.484093,Diciembre,2018
+Zona 1 - Distrito,1481.437806,164.445029,Enero,2019
+Zona 2 - San Cristóbal,782.7125252,100.993546,Enero,2019
+Zona 3 - Baní,217.2676457,28.16026,Enero,2019
+Zona 4 - San Juan,80.9430188,10.783248,Enero,2019
+Zona 5 - Barahona,115.6054231,14.611802,Enero,2019
+Zona 1 - Distrito,1472.774391,164.291227,Febrero,2019
+Zona 2 - San Cristóbal,766.4980415,100.179443,Febrero,2019
+Zona 3 - Baní,193.2906715,24.58424,Febrero,2019
+Zona 4 - San Juan,75.9153326,10.138824,Febrero,2019
+Zona 5 - Barahona,113.0303398,14.250192,Febrero,2019
+Zona 1 - Distrito,1463.30078,165.626086,Marzo,2019
+Zona 2 - San Cristóbal,764.1098829,100.43169,Marzo,2019
+Zona 3 - Baní,225.1540356,29.853333,Marzo,2019
+Zona 4 - San Juan,76.52944,10.356227,Marzo,2019
+Zona 5 - Barahona,113.737194,14.484741,Marzo,2019
+Zona 1 - Distrito,1551.982875,177.22019,Abril,2019
+Zona 2 - San Cristóbal,811.9229854,105.727428,Abril,2019
+Zona 3 - Baní,228.8493048,29.511589,Abril,2019
+Zona 4 - San Juan,79.5730663,10.898568,Abril,2019
+Zona 5 - Barahona,119.8403448,15.123173,Abril,2019
+Zona 1 - Distrito,1592.339775,179.694292,Mayo,2019
+Zona 2 - San Cristóbal,794.7195986,106.270619,Mayo,2019
+Zona 3 - Baní,218.2357617,27.001046,Mayo,2019
+Zona 4 - San Juan,84.0103712,11.444406,Mayo,2019
+Zona 5 - Barahona,122.8086518,15.632458,Mayo,2019
+Zona 1 - Distrito,1773.976737,196.402115,Junio,2019
+Zona 2 - San Cristóbal,863.7293088,115.11683,Junio,2019
+Zona 3 - Baní,201.0810399,25.415668,Junio,2019
+Zona 4 - San Juan,82.3953087,11.212742,Junio,2019
+Zona 5 - Barahona,126.5147824,15.91348,Junio,2019
+Zona 1 - Distrito,1846.419423,205.951933,Julio,2019
+Zona 2 - San Cristóbal,889.1620356,118.475919,Julio,2019
+Zona 3 - Baní,229.9753869,29.310979,Julio,2019
+Zona 4 - San Juan,89.0979322,11.700872,Julio,2019
+Zona 5 - Barahona,124.8145168,15.97759,Julio,2019
+Zona 1 - Distrito,1827.430752,206.836932,Agosto,2019
+Zona 2 - San Cristóbal,925.2826893,120.183791,Agosto,2019
+Zona 3 - Baní,286.7390036,38.263473,Agosto,2019
+Zona 4 - San Juan,88.500016,12.264996,Agosto,2019
+Zona 5 - Barahona,128.9277654,16.390366,Agosto,2019
+Zona 1 - Distrito,1837.543811,208.572448,Septiembre,2019
+Zona 2 - San Cristóbal,899.2365849,120.484378,Septiembre,2019
+Zona 3 - Baní,247.0285117,32.310133,Septiembre,2019
+Zona 4 - San Juan,88.2154027,11.876084,Septiembre,2019
+Zona 5 - Barahona,130.8316678,16.549087,Septiembre,2019
+Zona 1 - Distrito,1849.469766,207.761704,Octubre,2019
+Zona 2 - San Cristóbal,887.0388806,118.071127,Octubre,2019
+Zona 3 - Baní,232.6109566,30.025942,Octubre,2019
+Zona 4 - San Juan,85.4886513,11.570925,Octubre,2019
+Zona 5 - Barahona,120.8383031,15.459633,Octubre,2019
+Zona 1 - Distrito,1787.206022,201.841538,Noviembre,2019
+Zona 2 - San Cristóbal,902.3988833,120.425857,Noviembre,2019
+Zona 3 - Baní,235.4558958,30.1328,Noviembre,2019
+Zona 4 - San Juan,88.1430777,11.936896,Noviembre,2019
+Zona 5 - Barahona,126.5202905,16.088124,Noviembre,2019
+Zona 1 - Distrito,1699.306863,193.318041,Diciembre,2019
+Zona 2 - San Cristóbal,869.1801598,116.354737,Diciembre,2019
+Zona 3 - Baní,218.681295,28.42022,Diciembre,2019
+Zona 4 - San Juan,84.213473,11.351263,Diciembre,2019
+Zona 5 - Barahona,125.9362884,16.026189,Diciembre,2019
+Zona 1 - Distrito,1581.161009,179.079784,Enero,2020
+Zona 2 - San Cristóbal,809.8914454,108.24059,Enero,2020
+Zona 3 - Baní,220.0968414,27.886057,Enero,2020
+Zona 4 - San Juan,85.7455045,11.647769,Enero,2020
+Zona 5 - Barahona,125.4208544,15.96355,Enero,2020
+Zona 1 - Distrito,1503.686003,172.00354,Febrero,2020
+Zona 2 - San Cristóbal,804.4935956,108.030282,Febrero,2020
+Zona 3 - Baní,200.7771627,25.761667,Febrero,2020
+Zona 4 - San Juan,82.0100587,11.070569,Febrero,2020
+Zona 5 - Barahona,118.9906274,15.341965,Febrero,2020
+Zona 1 - Distrito,1601.564421,172.341386,Marzo,2020
+Zona 2 - San Cristóbal,819.8106087,110.411814,Marzo,2020
+Zona 3 - Baní,143.1067093,26.576531,Marzo,2020
+Zona 4 - San Juan,85.4660717,11.596716,Marzo,2020
+Zona 5 - Barahona,128.8762119,16.587681,Marzo,2020
+Zona 1 - Distrito,1380.769327,152.009107,Abril,2020
+Zona 2 - San Cristóbal,787.8542548,103.390109,Abril,2020
+Zona 3 - Baní,197.0815559,27.044927,Abril,2020
+Zona 4 - San Juan,82.546211,11.34614,Abril,2020
+Zona 5 - Barahona,123.7373174,16.034334,Abril,2020
+Zona 1 - Distrito,1424.975191,149.810955,Mayo,2020
+Zona 2 - San Cristóbal,879.359291,108.893941,Mayo,2020
+Zona 3 - Baní,197.9506247,24.687838,Mayo,2020
+Zona 4 - San Juan,92.1700489,12.741055,Mayo,2020
+Zona 5 - Barahona,127.7420444,16.4482,Mayo,2020
+Zona 1 - Distrito,1630.910492,171.885084,Junio,2020
+Zona 2 - San Cristóbal,953.109564,119.627375,Junio,2020
+Zona 3 - Baní,197.6664246,24.637151,Junio,2020
+Zona 4 - San Juan,92.5533204,12.520878,Junio,2020
+Zona 5 - Barahona,137.7757474,17.373097,Junio,2020
+Zona 1 - Distrito,1968.855649,199.848818,Julio,2020
+Zona 2 - San Cristóbal,1145.540939,132.363407,Julio,2020
+Zona 3 - Baní,220.0677386,27.316441,Julio,2020
+Zona 4 - San Juan,96.3971804,12.924654,Julio,2020
+Zona 5 - Barahona,153.9107231,18.270861,Julio,2020
+Zona 1 - Distrito,1765.411947,189.956556,Agosto,2020
+Zona 2 - San Cristóbal,970.7415921,125.368009,Agosto,2020
+Zona 3 - Baní,213.1666597,26.679991,Agosto,2020
+Zona 4 - San Juan,96.5741672,12.810171,Agosto,2020
+Zona 5 - Barahona,148.1987483,18.510791,Agosto,2020
+Zona 1 - Distrito,1711.724006,185.129142,Septiembre,2020
+Zona 2 - San Cristóbal,936.3776034,122.307224,Septiembre,2020
+Zona 3 - Baní,203.4181595,25.487712,Septiembre,2020
+Zona 4 - San Juan,94.1690329,12.587934,Septiembre,2020
+Zona 5 - Barahona,133.4707991,16.566158,Septiembre,2020
+Zona 1 - Distrito,1732.583116,186.40782,Octubre,2020
+Zona 2 - San Cristóbal,944.918589,121.279045,Octubre,2020
+Zona 3 - Baní,230.8110579,24.982755,Octubre,2020
+Zona 4 - San Juan,94.051461,12.495428,Octubre,2020
+Zona 5 - Barahona,137.5113361,16.749526,Octubre,2020
+Zona 1 - Distrito,1640.582597,182.734664,Noviembre,2020
+Zona 2 - San Cristóbal,907.4540168,120.497827,Noviembre,2020
+Zona 3 - Baní,198.7142401,24.357937,Noviembre,2020
+Zona 4 - San Juan,92.4931974,12.277494,Noviembre,2020
+Zona 5 - Barahona,130.6745527,16.268377,Noviembre,2020
+Zona 1 - Distrito,1498.105023,167.331505,Diciembre,2020
+Zona 2 - San Cristóbal,847.2359761,112.804417,Diciembre,2020
+Zona 3 - Baní,191.4147773,23.527241,Diciembre,2020
+Zona 4 - San Juan,88.666957,11.736264,Diciembre,2020
+Zona 5 - Barahona,123.5161653,15.437491,Diciembre,2020
+Zona 1 - Distrito,1428.721572,160.523384,Enero,2021
+Zona 2 - San Cristóbal,810.0307133,107.945324,Enero,2021
+Zona 3 - Baní,201.6998126,24.846147,Enero,2021
+Zona 4 - San Juan,86.0745195,11.534929,Enero,2021
+Zona 5 - Barahona,127.4358712,16.158608,Enero,2021
+Zona 1 - Distrito,1423.877653,156.291867,Febrero,2021
+Zona 2 - San Cristóbal,823.7635863,108.540995,Febrero,2021
+Zona 3 - Baní,208.7524991,26.033831,Febrero,2021
+Zona 4 - San Juan,84.1749254,11.335523,Febrero,2021
+Zona 5 - Barahona,131.1705926,16.552076,Febrero,2021
+Zona 1 - Distrito,1455.845813,161.350753,Marzo,2021
+Zona 2 - San Cristóbal,835.6509627,110.258011,Marzo,2021
+Zona 3 - Baní,205.2112819,25.822913,Marzo,2021
+Zona 4 - San Juan,86.4089489,11.634929,Marzo,2021
+Zona 5 - Barahona,128.2025849,16.420935,Marzo,2021
+Zona 1 - Distrito,1446.448916,162.57598,Abril,2021
+Zona 2 - San Cristóbal,854.0620589,114.411672,Abril,2021
+Zona 3 - Baní,213.5915169,26.812448,Abril,2021
+Zona 4 - San Juan,88.21142,11.958209,Abril,2021
+Zona 5 - Barahona,137.6020061,17.264922,Abril,2021
+Zona 1 - Distrito,1550.342617,170.757225,Mayo,2021
+Zona 2 - San Cristóbal,912.2761853,116.995462,Mayo,2021
+Zona 3 - Baní,216.9112452,26.386699,Mayo,2021
+Zona 4 - San Juan,90.5371597,12.235543,Mayo,2021
+Zona 5 - Barahona,135.9605497,16.92779,Mayo,2021
+Zona 1 - Distrito,1615.691078,183.30661,Junio,2021
+Zona 2 - San Cristóbal,977.2470167,125.511336,Junio,2021
+Zona 3 - Baní,219.8244739,28.355287,Junio,2021
+Zona 4 - San Juan,94.4792414,12.710591,Junio,2021
+Zona 5 - Barahona,143.9316581,18.308795,Junio,2021
+Zona 1 - Distrito,1614.008937,181.36168,Julio,2021
+Zona 2 - San Cristóbal,936.0163545,125.111698,Julio,2021
+Zona 3 - Baní,221.8727474,28.796527,Julio,2021
+Zona 4 - San Juan,92.9734843,12.702139,Julio,2021
+Zona 5 - Barahona,136.9900224,18.384558,Julio,2021
+Zona 1 - Distrito,1704.309905,190.937478,Agosto,2021
+Zona 2 - San Cristóbal,971.0245799,129.689852,Agosto,2021
+Zona 3 - Baní,227.1987314,28.632991,Agosto,2021
+Zona 4 - San Juan,97.9208349,13.302749,Agosto,2021
+Zona 5 - Barahona,148.880411,19.050209,Agosto,2021
+Zona 1 - Distrito,1759.979572,195.181858,Septiembre,2021
+Zona 2 - San Cristóbal,994.896546,130.980573,Septiembre,2021
+Zona 3 - Baní,221.8284437,28.112888,Septiembre,2021
+Zona 4 - San Juan,103.9539419,14.015319,Septiembre,2021
+Zona 5 - Barahona,145.0712172,18.576273,Septiembre,2021
+Zona 1 - Distrito,1817.866833,200.77674,Octubre,2021
+Zona 2 - San Cristóbal,1032.781348,134.861345,Octubre,2021
+Zona 3 - Baní,223.7874292,28.491584,Octubre,2021
+Zona 4 - San Juan,96.7324108,13.192863,Octubre,2021
+Zona 5 - Barahona,149.7741481,19.292334,Octubre,2021
+Zona 1 - Distrito,1767.077785,193.596341,Noviembre,2021
+Zona 2 - San Cristóbal,1021.364616,131.233119,Noviembre,2021
+Zona 3 - Baní,222.4080767,27.97677,Noviembre,2021
+Zona 4 - San Juan,100.4833234,13.374487,Noviembre,2021
+Zona 5 - Barahona,149.7331817,18.93294,Noviembre,2021
+Zona 1 - Distrito,1681.171498,183.945109,Diciembre,2021
+Zona 2 - San Cristóbal,1003.141336,127.353576,Diciembre,2021
+Zona 3 - Baní,227.7332931,27.902018,Diciembre,2021
+Zona 4 - San Juan,98.8861646,13.079513,Diciembre,2021
+Zona 5 - Barahona,151.0396195,19.002489,Diciembre,2021
+Zona 1 - Distrito,1603.93077,166.775923,Enero,2022
+Zona 2 - San Cristóbal,978.472329,116.223031,Enero,2022
+Zona 3 - Baní,249.759079,28.30185,Enero,2022
+Zona 4 - San Juan,106.6191044,12.892193,Enero,2022
+Zona 5 - Barahona,159.2931741,18.752862,Enero,2022
+Zona 1 - Distrito,1591.670112,167.457837,Febrero,2022
+Zona 2 - San Cristóbal,930.4672104,109.513817,Febrero,2022
+Zona 3 - Baní,239.2176515,27.215262,Febrero,2022
+Zona 4 - San Juan,101.8450768,12.303647,Febrero,2022
+Zona 5 - Barahona,157.5078651,18.130935,Febrero,2022
+Zona 1 - Distrito,1532.795561,161.948326,Marzo,2022
+Zona 2 - San Cristóbal,899.8297714,105.760712,Marzo,2022
+Zona 3 - Baní,251.5355457,28.208158,Marzo,2022
+Zona 4 - San Juan,99.8016232,12.068661,Marzo,2022
+Zona 5 - Barahona,157.5044968,18.221167,Marzo,2022
+Zona 1 - Distrito,1789.07211,173.416248,Abril,2022
+Zona 2 - San Cristóbal,1041.473292,113.084619,Abril,2022
+Zona 3 - Baní,266.057441,29.022173,Abril,2022
+Zona 4 - San Juan,118.6023906,12.904492,Abril,2022
+Zona 5 - Barahona,176.5437231,18.791483,Abril,2022
+Zona 1 - Distrito,1753.184472,167.532912,Mayo,2022
+Zona 2 - San Cristóbal,1010.533338,108.575662,Mayo,2022
+Zona 3 - Baní,260.9881988,26.927918,Mayo,2022
+Zona 4 - San Juan,117.7448209,12.856359,Mayo,2022
+Zona 5 - Barahona,175.460051,19.016249,Mayo,2022
+Zona 1 - Distrito,2150.429487,198.496168,Junio,2022
+Zona 2 - San Cristóbal,1167.786309,124.192076,Junio,2022
+Zona 3 - Baní,287.905129,29.837443,Junio,2022
+Zona 4 - San Juan,126.4858266,13.748933,Junio,2022
+Zona 5 - Barahona,190.6121925,20.054768,Junio,2022
+Zona 1 - Distrito,2182.135941,200.227778,Julio,2022
+Zona 2 - San Cristóbal,1265.18838,125.265309,Julio,2022
+Zona 3 - Baní,298.8160905,30.49513,Julio,2022
+Zona 4 - San Juan,131.491018,14.163001,Julio,2022
+Zona 5 - Barahona,196.1081917,20.059322,Julio,2022
+Zona 1 - Distrito,2060.470703,197.790297,Agosto,2022
+Zona 2 - San Cristóbal,1173.44359,126.936183,Agosto,2022
+Zona 3 - Baní,299.5156873,31.392699,Agosto,2022
+Zona 4 - San Juan,123.2261034,13.692873,Agosto,2022
+Zona 5 - Barahona,192.2728688,20.310317,Agosto,2022
+Zona 1 - Distrito,2165.684246,203.229078,Septiembre,2022
+Zona 2 - San Cristóbal,1195.63173,127.765499,Septiembre,2022
+Zona 3 - Baní,295.7108688,30.893332,Septiembre,2022
+Zona 4 - San Juan,126.0777945,13.692615,Septiembre,2022
+Zona 5 - Barahona,195.155331,20.281333,Septiembre,2022
+Zona 1 - Distrito,2115.780464,198.271554,Octubre,2022
+Zona 2 - San Cristóbal,1135.776525,121.60133,Octubre,2022
+Zona 3 - Baní,269.0686844,28.126541,Octubre,2022
+Zona 4 - San Juan,123.128737,13.38593,Octubre,2022
+Zona 5 - Barahona,179.8050415,19.065349,Octubre,2022
+Zona 1 - Distrito,2095.781607,197.95073,Noviembre,2022
+Zona 2 - San Cristóbal,1140.625939,122.078666,Noviembre,2022
+Zona 3 - Baní,281.2281313,28.608439,Noviembre,2022
+Zona 4 - San Juan,123.3903499,13.332476,Noviembre,2022
+Zona 5 - Barahona,173.1319586,18.511111,Noviembre,2022
+Zona 1 - Distrito,1882.406404,181.103161,Diciembre,2022
+Zona 2 - San Cristóbal,1052.811836,114.894256,Diciembre,2022
+Zona 3 - Baní,277.7843223,28.376231,Diciembre,2022
+Zona 4 - San Juan,116.6489473,12.641731,Diciembre,2022
+Zona 5 - Barahona,172.6439413,18.350946,Diciembre,2022
+Zona 1 - Distrito,1769.64069,170.726185,Enero,2023
+Zona 2 - San Cristóbal,1020.768266,109.828211,Enero,2023
+Zona 3 - Baní,280.3145924,28.858536,Enero,2023
+Zona 4 - San Juan,118.7615019,12.762274,Enero,2023
+Zona 5 - Barahona,177.705417,18.487968,Enero,2023
+Zona 1 - Distrito,1768.611114,169.592513,Febrero,2023
+Zona 2 - San Cristóbal,1129.183643,124.267985,Febrero,2023
+Zona 3 - Baní,274.7228925,27.595809,Febrero,2023
+Zona 4 - San Juan,113.0439601,12.263731,Febrero,2023
+Zona 5 - Barahona,175.1660696,18.1883,Febrero,2023
+Zona 1 - Distrito,1788.782998,174.044761,Marzo,2023
+Zona 2 - San Cristóbal,1133.581446,127.545132,Marzo,2023
+Zona 3 - Baní,296.4462253,30.953576,Marzo,2023
+Zona 4 - San Juan,115.6572238,12.57128,Marzo,2023
+Zona 5 - Barahona,170.7626082,18.944492,Marzo,2023
+Zona 1 - Distrito,1887.013284,185.948227,Abril,2023
+Zona 2 - San Cristóbal,1183.921637,135.54682,Abril,2023
+Zona 3 - Baní,281.9895466,30.427405,Abril,2023
+Zona 4 - San Juan,121.1317607,13.152484,Abril,2023
+Zona 5 - Barahona,185.9899848,19.573728,Abril,2023
+Zona 1 - Distrito,1994.146187,194.650284,Mayo,2023
+Zona 2 - San Cristóbal,1182.980178,133.973285,Mayo,2023
+Zona 3 - Baní,289.1203423,29.879052,Mayo,2023
+Zona 4 - San Juan,119.7890941,12.999862,Mayo,2023
+Zona 5 - Barahona,181.0489032,19.114885,Mayo,2023
+Zona 1 - Distrito,2261.346097,218.610149,Junio,2023
+Zona 2 - San Cristóbal,1299.777304,147.827195,Junio,2023
+Zona 3 - Baní,291.1675115,30.809344,Junio,2023
+Zona 4 - San Juan,128.6639177,13.939062,Junio,2023
+Zona 5 - Barahona,190.811817,20.176846,Junio,2023
+Zona 1 - Distrito,2419.485257,227.963291,Julio,2023
+Zona 2 - San Cristóbal,1359.353724,153.176809,Julio,2023
+Zona 3 - Baní,319.5460797,32.76096,Julio,2023
+Zona 4 - San Juan,133.7982005,14.462866,Julio,2023
+Zona 5 - Barahona,211.3143127,19.530624,Julio,2023
+Zona 1 - Distrito,2326.084678,224.618502,Agosto,2023
+Zona 2 - San Cristóbal,1324.53668,151.825104,Agosto,2023
+Zona 3 - Baní,328.698869,33.828664,Agosto,2023
+Zona 4 - San Juan,139.6031535,14.979822,Agosto,2023
+Zona 5 - Barahona,184.5009205,20.843835,Agosto,2023
+Zona 1 - Distrito,2313.26372,222.859745,Septiembre,2023
+Zona 2 - San Cristóbal,1343.118084,150.820175,Septiembre,2023
+Zona 3 - Baní,311.743968,31.917422,Septiembre,2023
+Zona 4 - San Juan,135.7767227,14.680714,Septiembre,2023
+Zona 5 - Barahona,193.2967698,20.732076,Septiembre,2023
+Zona 1 - Distrito,2439.307029,234.480684,Octubre,2023
+Zona 2 - San Cristóbal,1393.027633,155.685715,Octubre,2023
+Zona 3 - Baní,305.8154019,31.8666,Octubre,2023
+Zona 4 - San Juan,137.6266732,14.837874,Octubre,2023
+Zona 5 - Barahona,190.9027784,20.148332,Octubre,2023
+Zona 1 - Distrito,2364.951328,227.672501,Noviembre,2023
+Zona 2 - San Cristóbal,1361.377263,152.946102,Noviembre,2023
+Zona 3 - Baní,306.5810479,31.056699,Noviembre,2023
+Zona 4 - San Juan,133.9340917,14.488567,Noviembre,2023
+Zona 5 - Barahona,183.3623837,19.582586,Noviembre,2023
+Zona 1 - Distrito,2070.61823,203.651599,Diciembre,2023
+Zona 2 - San Cristóbal,1229.845338,138.05226,Diciembre,2023
+Zona 3 - Baní,277.6942263,28.427085,Diciembre,2023
+Zona 4 - San Juan,120.9217964,13.088748,Diciembre,2023
+Zona 5 - Barahona,176.1092555,18.128616,Diciembre,2023
+Zona 1 - Distrito,1911.412865,185.365068,Enero,2024
+Zona 2 - San Cristóbal,1164.833383,129.173813,Enero,2024
+Zona 3 - Baní,281.2907264,28.697287,Enero,2024
+Zona 4 - San Juan,124.6756567,13.510698,Enero,2024
+Zona 5 - Barahona,164.8034132,18.530001,Enero,2024
+Zona 1 - Distrito,1957.335865,190.04639,Febrero,2024
+Zona 2 - San Cristóbal,1169.812011,127.1145,Febrero,2024
+Zona 3 - Baní,285.4022655,28.78304,Febrero,2024
+Zona 4 - San Juan,122.3235558,13.188712,Febrero,2024
+Zona 5 - Barahona,179.5979541,19.1087,Febrero,2024
+Zona 1 - Distrito,1919.315355,185.732287,Marzo,2024
+Zona 2 - San Cristóbal,1156.467085,125.392207,Marzo,2024
+Zona 3 - Baní,289.7184382,29.84816,Marzo,2024
+Zona 4 - San Juan,132.2842469,13.27051,Marzo,2024
+Zona 5 - Barahona,175.3930374,18.730963,Marzo,2024
+Zona 1 - Distrito,2045.519782,198.513445,Abril,2024
+Zona 2 - San Cristóbal,1236.300114,134.220916,Abril,2024
+Zona 3 - Baní,309.4518537,31.65787,Abril,2024
+Zona 4 - San Juan,125.8615661,14.593841,Abril,2024
+Zona 5 - Barahona,186.4774599,19.626232,Abril,2024
+Zona 1 - Distrito,2102.151814,203.839657,Mayo,2024
+Zona 2 - San Cristóbal,1263.170524,138.826565,Mayo,2024
+Zona 3 - Baní,307.2112781,31.222253,Mayo,2024
+Zona 4 - San Juan,133.8366992,14.509946,Mayo,2024
+Zona 5 - Barahona,186.8007379,19.761614,Mayo,2024
+Zona 1 - Distrito,2287.989398,219.405269,Junio,2024
+Zona 2 - San Cristóbal,1328.591035,143.977945,Junio,2024
+Zona 3 - Baní,309.2068449,31.667645,Junio,2024
+Zona 4 - San Juan,143.1026799,15.411434,Junio,2024
+Zona 5 - Barahona,186.7425039,19.79344,Junio,2024
+Zona 1 - Distrito,2388.523035,225.697528,Julio,2024
+Zona 2 - San Cristóbal,1299.852564,144.195965,Julio,2024
+Zona 3 - Baní,311.0642596,32.254372,Julio,2024
+Zona 4 - San Juan,138.7610783,14.92981,Julio,2024
+Zona 5 - Barahona,193.74154,19.763666,Julio,2024
+Zona 1 - Distrito,2375.95051,224.152153,Agosto,2024
+Zona 2 - San Cristóbal,1372.746442,150.913171,Agosto,2024
+Zona 3 - Baní,327.5994767,33.57569,Agosto,2024
+Zona 4 - San Juan,143.9244371,15.424326,Agosto,2024
+Zona 5 - Barahona,198.6834519,20.914485,Agosto,2024
+Zona 1 - Distrito,2435.834219,228.919471,Septiembre,2024
+Zona 2 - San Cristóbal,1389.778483,150.093712,Septiembre,2024
+Zona 3 - Baní,340.5367029,34.961852,Septiembre,2024
+Zona 4 - San Juan,147.9618205,15.815376,Septiembre,2024
+Zona 5 - Barahona,203.7759975,21.159224,Septiembre,2024
+Zona 1 - Distrito,2501.31569,235.87796,Octubre,2024
+Zona 2 - San Cristóbal,1370.504865,146.932024,Octubre,2024
+Zona 3 - Baní,329.0464064,33.766245,Octubre,2024
+Zona 4 - San Juan,150.8792726,16.015694,Octubre,2024
+Zona 5 - Barahona,204.3542214,20.953518,Octubre,2024
+Zona 1 - Distrito,2372.656548,225.431489,Noviembre,2024
+Zona 2 - San Cristóbal,1334.574685,143.645959,Noviembre,2024
+Zona 3 - Baní,321.2527946,32.649661,Noviembre,2024
+Zona 4 - San Juan,142.6262824,15.187672,Noviembre,2024
+Zona 5 - Barahona,197.1577765,20.385617,Noviembre,2024
+Zona 1 - Distrito,2080.222663,195.473281,Diciembre,2024
+Zona 2 - San Cristóbal,1242.257532,130.775859,Diciembre,2024
+Zona 3 - Baní,289.213677,29.39887,Diciembre,2024
+Zona 4 - San Juan,130.0042155,13.92823,Diciembre,2024
+Zona 5 - Barahona,180.0855433,18.520314,Diciembre,2024
+Zona 1 - Distrito,1968.949715,185.06548,Enero,2025
+Zona 2 - San Cristóbal,1181.56615,124.015467,Enero,2025
+Zona 3 - Baní,310.9938257,31.308938,Enero,2025
+Zona 4 - San Juan,137.0827815,14.578134,Enero,2025
+Zona 5 - Barahona,194.7675379,19.722798,Enero,2025
+Zona 1 - Distrito,1941.6041234,178.695299,Febrero,2025
+Zona 2 - San Cristóbal,1160.0631866,122.451118,Febrero,2025
+Zona 3 - Baní,289.9808553,29.399758,Febrero,2025
+Zona 4 - San Juan,127.2843880,13.498192,Febrero,2025
+Zona 5 - Barahona,189.6784237,19.071131,Febrero,2025
+Zona 1 - Distrito,1941.6522313,177.023401,Marzo,2025
+Zona 2 - San Cristóbal,1187.1539267,123.800983,Marzo,2025
+Zona 3 - Baní,309.7008868,32.085236,Marzo,2025
+Zona 4 - San Juan,129.8571758,13.81721,Marzo,2025
+Zona 5 - Barahona,191.3964413,19.307977,Marzo,2025
+Zona 1 - Distrito,2070.3769431,188.309098,Abril,2025
+Zona 2 - San Cristóbal,1291.2818260,134.829178,Abril,2025
+Zona 3 - Baní,332.4003242,33.670607,Abril,2025
+Zona 4 - San Juan,140.5454548,14.963179,Abril,2025
+Zona 5 - Barahona,207.7154379,20.940899,Abril,2025
+Zona 1 - Distrito,2021.5916196,183.427363,Mayo,2025
+Zona 2 - San Cristóbal,1234.6540622,130.16304,Mayo,2025
+Zona 3 - Baní,325.9663921,32.497389,Mayo,2025
+Zona 4 - San Juan,135.7114918,14.591796,Mayo,2025
+Zona 5 - Barahona,199.8880067,20.136264,Mayo,2025
+Zona 1 - Distrito,2282.7319237,207.199729,Junio,2025
+Zona 2 - San Cristóbal,1352.9840135,142.650035,Junio,2025
+Zona 3 - Baní,344.8135138,34.291564,Junio,2025
+Zona 4 - San Juan,148.5833199,15.874446,Junio,2025
+Zona 5 - Barahona,208.4042542,21.00234,Junio,2025
+Zona 1 - Distrito,2253.6427796,204.669948,Julio,2025
+Zona 2 - San Cristóbal,1338.6354425,140.593791,Julio,2025
+Zona 3 - Baní,346.2713503,34.912403,Julio,2025
+Zona 4 - San Juan,150.5325689,16.114674,Julio,2025
+Zona 5 - Barahona,220.8875981,21.841916,Julio,2025
+Zona Distrito,2406.7258654,218.612197,Agosto,2025
+Zona Santo Domingo,855.6999749,88.913754,Agosto,2025
+Zona San Cristobal,558.2758826,58.99465,Agosto,2025
+Zona Bani,365.2380491,36.363141,Agosto,2025
+Zona San Juan ,161.6243510,17.104963,Agosto,2025
+Zona Barahona,237.1696550,23.409486,Agosto,2025
+Zona Distrito,2587.1068904,233.389278,Septiembre,2025
+Zona Santo Domingo,895.8719675,91.87353,Septiembre,2025
+Zona San Cristobal,590.7973502,61.505214,Septiembre,2025
+Zona Bani,365.7114825,36.263167,Septiembre,2025
+Zona San Juan ,160.3327444,16.963631,Septiembre,2025
+Zona Barahona,235.4969238,23.20512,Septiembre,2025
+Zona Distrito,2463.3411336,221.917438,Octubre,2025
+Zona Santo Domingo,820.5204256,82.865284,Octubre,2025
+Zona San Cristobal,562.9261865,58.919764,Octubre,2025
+Zona Bani,346.3049291,34.332296,Octubre,2025
+Zona San Juan ,154.6031101,16.433078,Octubre,2025
+Zona Barahona,223.7103961,22.073598,Octubre,2025
+Zona Distrito,2256.1757533,204.631715,Noviembre,2025
+Zona Santo Domingo,749.9452000,76.442611,Noviembre,2025
+Zona San Cristobal,531.0600009,55.536795,Noviembre,2025
+Zona Bani,310.0922216,31.024958,Noviembre,2025
+Zona San Juan ,143.8428691,15.408409,Noviembre,2025
+Zona Barahona,204.2520884,20.007223,Noviembre,2025
+Zona Distrito,2154.7013245,196.085692,Diciembre,2025
+Zona Santo Domingo,742.2312226,75.860266,Diciembre,2025
+Zona San Cristobal,520.8489605,54.163381,Diciembre,2025
+Zona Bani,325.8194265,32.888234,Diciembre,2025
+Zona San Juan ,145.4111638,15.479788,Diciembre,2025
+Zona Barahona,201.2051418,19.674068,Diciembre,2025
+Zona Distrito,1954.6612124,176.513638,Enero,2026
+Zona Santo Domingo,663.7235240,67.289465,Enero,2026
+Zona San Cristobal,482.2051287,49.311466,Enero,2026
+Zona Bani,326.7707160,32.697934,Enero,2026
+Zona San Juan ,141.8936496,15.040398,Enero,2026
+Zona Barahona,205.6951537,20.338532,Enero,2026
+Zona Distrito,1865.2422316,168.2797478,Febrero,2026
+Zona Santo Domingo,668.1302950,66.87250905,Febrero,2026
+Zona San Cristobal,439.8377748,48.65400448,Febrero,2026
+Zona Bani,322.9635248,32.06446909,Febrero,2026
+Zona San Juan ,142.2201909,14.859221,Febrero,2026
+Zona Barahona,201.7372786,20.07604454,Febrero,2026
+Zona Distrito,1892.4857718,169.0987778,Marzo,2026
+Zona Santo Domingo,672.8727064,67.53230962,Marzo,2026
+Zona San Cristobal,488.4972081,49.14022684,Marzo,2026
+Zona Bani,332.0648062,33.07899051,Marzo,2026
+Zona San Juan ,145.7032265,15.3846,Marzo,2026
+Zona Barahona,213.5815566,21.24432456,Marzo,2026
+Zona Distrito,1961.1503925,176.4982833,Abril,2026
+Zona Santo Domingo,685.8053825,69.27609723,Abril,2026
+Zona San Cristobal,493.5566744,53.18934567,Abril,2026
+Zona Bani,338.8949699,34.01234725,Abril,2026
+Zona San Juan ,154.2859405,16.507655,Abril,2026
+Zona Barahona,216.9728545,21.87320115,Abril,2026
+Zona Distrito,2130.5075233,190.3000911,Mayo,2026
+Zona Santo Domingo,755.4289778,75.39313849,Mayo,2026
+Zona San Cristobal,518.6682832,54.34691033,Mayo,2026
+Zona Bani,346.6481238,34.06940137,Mayo,2026
+Zona San Juan ,154.6754237,16.474538,Mayo,2026
+Zona Barahona,209.8841500,20.86976398,Mayo,2026
+Zona Distrito,2294.9761394,205.0552665,Junio,2026
+Zona Santo Domingo,787.6191188,78.5348513,Junio,2026
+Zona San Cristobal,535.1183286,57.0193283,Junio,2026
+Zona Bani,376.8768192,37.3304847,Junio,2026
+Zona San Juan ,169.7930815,17.923292,Junio,2026
+Zona Barahona,241.2857615,23.7312771,Junio,2026
+Zona Distrito,2441.7228311,217.9714216,Julio,2026
+Zona Santo Domingo,883.9631679,85.8917077,Julio,2026
+Zona San Cristobal,597.0000527,61.1693237,Julio,2026
+Zona Bani,410.7141238,40.2121369,Julio,2026
+Zona San Juan ,179.8462168,18.876698,Julio,2026
+Zona Barahona,260.7912971,24.9886814,Julio,2026
+Zona Distrito,2442.9272573,223.0685665,Agosto,2026
+Zona Santo Domingo,876.4779832,87.1054403,Agosto,2026
+Zona San Cristobal,603.8130654,62.9083568,Agosto,2026
+Zona Bani,414.5411315,40.5632526,Agosto,2026
+Zona San Juan ,185.8287224,19.35579,Agosto,2026
+Zona Barahona,267.7966173,26.1198303,Agosto,2026
+Zona Distrito,2551.1665275,229.2360138,Septiembre,2026
+Zona Santo Domingo,907.9018191,89.7974016,Septiembre,2026
+Zona San Cristobal,615.8841721,64.2004774,Septiembre,2026
+Zona Bani,424.5536051,41.5087467,Septiembre,2026
+Zona San Juan ,193.4745546,20.07183,Septiembre,2026
+Zona Barahona,270.2199424,26.2784644,Septiembre,2026
+Zona Distrito,2477.3842486,223.8725266,Octubre,2026
+Zona Santo Domingo,873.5126425,86.8204967,Octubre,2026
+Zona San Cristobal,598.9524620,62.0298672,Octubre,2026
+Zona Bani,406.3767022,39.7495475,Octubre,2026
+Zona San Juan ,183.2705117,19.23852,Octubre,2026
+Zona Barahona,263.4542896,25.2509407,Octubre,2026
+Zona Distrito,2429.2618936,218.9790217,Noviembre,2026
+Zona Santo Domingo,819.4996306,81.5971583,Noviembre,2026
+Zona San Cristobal,580.2599889,60.357538,Noviembre,2026
+Zona Bani,389.9571043,38.9286765,Noviembre,2026
+Zona San Juan ,172.3394027,18.190468,Noviembre,2026
+Zona Barahona,232.7243094,22.5283397,Noviembre,2026
